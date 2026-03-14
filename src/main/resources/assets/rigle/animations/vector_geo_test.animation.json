@@ -1,0 +1,56 @@
+{
+  "format_version": "1.8.0",
+  "animations": {
+    "test": {
+      "animation_length": 0.5,
+      "loop": true,
+      "bones": {
+        "Waist": {
+          "position": {
+            "0.0": {
+              "vector": [0, 0, 0],
+              "lerp_mode": "catmullrom"
+            },
+            "0.5": {
+              "vector": [0, 0.5, 0],
+              "lerp_mode": "catmullrom"
+            }
+          }
+        },
+        "Head": {
+          "position": {
+            "vector": [0, 0, 0]
+          }
+        },
+        "Right Arm": {
+          "rotation": {
+            "0.0": {
+              "vector": [0, 0, 0]
+            },
+            "0.5": {
+              "vector": [0, 0, 45]
+            }
+          },
+          "position": {
+            "vector": [0, 0, 0]
+          }
+        },
+        "Left Arm": {
+          "position": {
+            "vector": [0, 0, 0]
+          }
+        },
+        "Right Leg": {
+          "position": {
+            "vector": [0, 0, 0]
+          }
+        },
+        "Left Leg": {
+          "position": {
+            "vector": [0, 0, 0]
+          }
+        }
+      }
+    }
+  }
+}

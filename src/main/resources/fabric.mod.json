@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "id": "rigle",
+  "version": "${version}",
+  "name": "Rigle",
+  "description": "Reusable Fabric player animation API for Blockbench and vector-style vanilla player animations.",
+  "authors": [
+    "ITG"
+  ],
+  "contact": {},
+  "license": "Apache-2.0",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "net.itg.rigle.RigleMod"
+    ],
+    "client": [
+      "net.itg.rigle.client.RigleClientMod"
+    ]
+  },
+  "mixins": [
+    "rigle.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=${loader_version}",
+    "minecraft": "${minecraft_version}",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "format_version": "1.8.0",
+  "animations": {
+    "test": {
+      "animation_length": 0.5,
+      "rigle_first_person_target": "BOTH_ARMS",
+      "bones": {
+        "Right Arm": {
+          "rotation": {
+            "0.0": [0, 0, 0],
+            "0.5": [40, 0, 20]
+          },
+          "position": {
+            "0.0": [0, 0, 0],
+            "0.5": [-2, 1, 0]
+          }
+        },
+        "Left Arm": {
+          "rotation": {
+            "0.0": [0, 0, 0],
+            "0.5": [-20, 0, -20]
+          },
+          "position": [0, 0, 0]
+        }
+      }
+    }
+  }
+}
